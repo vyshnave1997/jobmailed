@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VIKI THE JOB HUNTER",
+  title: "VIKI it hunter",
   description: "job hunting made easy with viki",
 };
 
