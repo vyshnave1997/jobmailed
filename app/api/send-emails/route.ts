@@ -401,7 +401,7 @@ const generateHTMLCoverLetter = (companyName: string, jobTitle: string, applican
           <div class="contact-info">
             <div><strong>📧 Email:</strong> <a href="mailto:vyshnave@zohomail.com">vyshnave@zohomail.com</a></div>
             <div><strong>📱 Mobile:</strong> <a href="tel:+971582421633">+971 58 242 1633</a></div>
-            <div><strong>💼 LinkedIn:</strong> <a href="https://linkedin.com/in/vyshnave" target="_blank">linkedin.com/in/vyshnave</a></div>
+            
           </div>
         </div>
         
